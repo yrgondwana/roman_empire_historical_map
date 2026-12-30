@@ -4,6 +4,9 @@ This Jupyter notebook maps the Roman Empire at its greatest extent, under Empero
 
 ![Roman Empire at peak extent, 117 AD](roman_empire_117ad_actual.png)
 
+*World context: the same boundary at global scale.*
+![The Roman Empire (117 AD) in world context](roman_empire_117ad_world_view.png)
+
 ## Why this project exists
 A common shortcut for mapping an ancient empire is to shade in today's countries: Algeria, Germany, the UK and so on. That overstates Rome badly. The Romans held only a coastal strip of North Africa, England and Wales but not Scotland, and the lands west of the Rhine but not Germany as a whole.
 
